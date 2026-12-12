@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>nafcorp — Nafis Raditya Putra Riandi Portfolio</title>
+    <meta
+      name="description"
+      content="Portofolio personal Nafis Raditya Putra Riandi (nafcorp) di bidang Network Infrastructure, Web Development, dan System Administration berbasis HTML5 &amp; CSS3 murni."
+    />
+    <meta property="og:title" content="nafcorp — Nafis Raditya Putra Riandi Portfolio" />
+    <meta
+      property="og:description"
+      content="Portofolio personal Nafis Raditya Putra Riandi (nafcorp) di bidang Network Infrastructure, Web Development, dan System Administration berbasis HTML5 &amp; CSS3 murni."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <!-- Google Fonts: Plus Jakarta Sans + Playfair Display + JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Playfair+Display:ital,wght@0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Modular Pure CSS Stylesheets -->
+    <link rel="stylesheet" href="css/variables.css" />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/layout.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/animations.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  <link rel="stylesheet" href="/index.css">
+
+</head>
+
+<body>
+        <!-- Pure-CSS Mobile Navigation State -->
+    <input type="checkbox" id="nav-toggle" class="nav-toggle-input" aria-label="Buka atau tutup menu navigasi" />
+    <!-- Pure-CSS Dark/Light Theme State -->
+    <input type="checkbox" id="theme-toggle" class="theme-toggle-input" aria-label="Ganti mode tema terang atau gelap" />
+    
+        <!-- 3-Zone Top Navigation Bar -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <!-- Zone 1: Single-line Brand Wordmark -->
+        <a href="#home" class="brand-wordmark">nafcorp</a>
+
+        <!-- Zone 2: 4 Concise Single-Line Links -->
+        <nav class="primary-nav" aria-label="Navigasi utama">
+          <a href="#about" class="nav-link">Tentang</a>
+          <a href="#portfolio" class="nav-link">Project</a>
+          <a href="#skills" class="nav-link">Skill</a>
+          <a href="#journal" class="nav-link">Jurnal</a>
+        </nav>
+
+        <!-- Zone 3: 1 Primary CTA + Mobile Hamburger Button -->
+        <div class="header-actions">
+          <a href="#contact" class="btn btn-primary header-cta">Hubungi Saya</a>
+          <label for="nav-toggle" class="nav-toggle-btn" aria-label="Menu Navigasi">
+            <svg class="icon-open" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="4" x2="20" y1="6" y2="6" />
+              <line x1="4" x2="20" y1="12" y2="12" />
+              <line x1="4" x2="20" y1="18" y2="18" />
+            </svg>
+            <svg class="icon-close" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M18 6 6 18" />
+              <path d="m6 6 12 12" />
+            </svg>
+          </label>
+        </div>
+      </div>
+      
+      <!-- Mobile CSS Drawer -->
+      <nav class="mobile-drawer" aria-label="Navigasi seluler">
+        <a href="#about" class="nav-link">Tentang</a>
+        <a href="#portfolio" class="nav-link">Project</a>
+        <a href="#skills" class="nav-link">Skill</a>
+        <a href="#journal" class="nav-link">Jurnal</a>
+        <a href="#contact" class="btn btn-primary">Hubungi Saya</a>
+      </nav>
+    </header>
+
+
+
+</body>
+
+</html>
