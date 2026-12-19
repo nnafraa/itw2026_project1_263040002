@@ -214,7 +214,7 @@
   display: flex;
   width: max-content;
   gap: 2.5rem;
-  animation: marquee-scroll 34s linear infinite;
+  animation: marquee-scroll 30s linear infinite;
 }
 
 .marquee-item {

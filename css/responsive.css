@@ -1,0 +1,117 @@
+
+@media (max-width: 1024px) {
+  .grid-3 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .about-split,
+  .skills-shelf-split,
+  .contact-split {
+    grid-template-columns: 1fr;
+  }
+
+  .metrics-strip {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  .container {
+    width: min(100% - 2rem, var(--container-max));
+  }
+
+  .section {
+    padding-block: 3.25rem;
+  }
+
+  .section-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  /* 15% Mobile Sticky Cap & CSS-Only Hamburger Menu */
+  .header-inner {
+    min-height: 3.85rem;
+    gap: 1rem;
+  }
+
+  .primary-nav,
+  .header-cta {
+    display: none;
+  }
+
+  .nav-toggle-btn {
+    display: inline-flex;
+  }
+
+  .nav-toggle-input:checked ~ .site-header .nav-toggle-btn .icon-open {
+    display: none;
+  }
+
+  .nav-toggle-input:checked ~ .site-header .nav-toggle-btn .icon-close {
+    display: block;
+  }
+
+  .nav-toggle-input:checked ~ .site-header .mobile-drawer {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    padding: 1rem 1rem 1.35rem;
+    border-top: 1px solid var(--border-hairline);
+    background-color: var(--bg-surface);
+  }
+
+  .mobile-drawer .nav-link {
+    padding-block: 0.65rem;
+    font-size: var(--text-base);
+    border-bottom: 1px solid var(--border-hairline);
+  }
+
+  .mobile-drawer .btn {
+    margin-top: 0.5rem;
+    width: 100%;
+  }
+
+  /* Hero Split Stacks Photo on Top on Mobile (Matched to Reference) */
+  .hero-split {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .hero-visual {
+    order: -1;
+  }
+
+  .portrait-frame {
+    width: 210px;
+  }
+
+  .grid-3,
+  .grid-2,
+  .shelf-grid,
+  .form-row,
+  .modal-specs {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 480px) {
+  .metrics-strip {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-cta-row {
+    width: 100%;
+  }
+
+  .hero-cta-row .btn,
+  .theme-switch-label {
+    flex: 1 1 auto;
+    justify-content: center;
+  }
+}
