@@ -1,9 +1,9 @@
 # Portofolio Pribadi — nafcorp
 
 - Nama  : Nafis Raditya Putra Riandi
-- NIM   : [Isi NIM Anda]
-- Kelas : [Isi Kelas Anda]
-- Live  : https://[username].github.io/itw2026_project1_[nim]/
+- NIM   : 263040002
+- Kelas : TIF A
+- Live  : https://nnafraa.github.io/itw2026_project1_263040002/
 
 ## Deskripsi
 Website portofolio statis pribadi (single page) yang menampilkan profil singkat, bidang keahlian di jaringan komputer dan pengembangan web, daftar sertifikasi, tiga karya pilihan, serta formulir kontak. Dibangun menggunakan HTML5 semantik dan CSS3 murni tanpa JavaScript maupun framework CSS.
