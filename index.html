@@ -1,573 +1,545 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
+
 <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>nafcorp — Portofolio Nafis Raditya Putra Riandi</title>
+  <meta
+    name="description"
+    content="Portofolio pribadi Nafis Raditya Putra Riandi (nafcorp) di bidang jaringan komputer, pengembangan web statis, dan administrasi sistem."
+  >
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'%3E%3Crect%20width='64'%20height='64'%20rx='12'%20fill='%2309090b'/%3E%3Ctext%20x='50%25'%20y='55%25'%20dominant-baseline='middle'%20text-anchor='middle'%20fill='%23fafafa'%20font-family='Georgia,serif'%20font-style='italic'%20font-weight='700'%20font-size='34'%3En%3C/text%3E%3C/svg%3E"
+  >
 
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>nafcorp — Nafis Raditya Putra Riandi Portfolio</title>
-    <meta
-      name="description"
-      content="Portofolio personal Nafis Raditya Putra Riandi (nafcorp) di bidang Network Infrastructure, Web Development, dan System Administration berbasis HTML5 &amp; CSS3 murni."
-    />
-    <meta property="og:title" content="nafcorp — Nafis Raditya Putra Riandi Portfolio" />
-    <meta
-      property="og:description"
-      content="Portofolio personal Nafis Raditya Putra Riandi (nafcorp) di bidang Network Infrastructure, Web Development, dan System Administration berbasis HTML5 &amp; CSS3 murni."
-    />
-    <meta property="og:type" content="website" />
-    <meta name="twitter:card" content="summary_large_image" />
+  <!-- Google Fonts: Plus Jakarta Sans, Playfair Display, dan JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Playfair+Display:ital,wght@0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  >
 
-    <!-- Google Fonts: Plus Jakarta Sans + Playfair Display + JetBrains Mono -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Playfair+Display:ital,wght@0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
-      rel="stylesheet"
-    />
-
-    <!-- Modular Pure CSS Stylesheets -->
-    <link rel="stylesheet" href="css/variable.css" />
-    <link rel="stylesheet" href="css/base.css" />
-    <link rel="stylesheet" href="css/layout.css" />
-    <link rel="stylesheet" href="css/componen.css" />
-    <link rel="stylesheet" href="css/animasi.css" />
-    <link rel="stylesheet" href="css/responsive.css" />
-  <link rel="stylesheet" href="/index.css">
-
+  <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
-        <!-- Pure-CSS Mobile Navigation State -->
-    <input type="checkbox" id="nav-toggle" class="nav-toggle-input" aria-label="Buka atau tutup menu navigasi" />
-    <!-- Pure-CSS Dark/Light Theme State -->
-    <input type="checkbox" id="theme-toggle" class="theme-toggle-input" aria-label="Ganti mode tema terang atau gelap" />
-    
-        <!-- 3-Zone Top Navigation Bar -->
-    <header class="site-header">
-      <div class="container header-inner">
-        <!-- Zone 1: Single-line Brand Wordmark -->
-        <a href="#home" class="brand-wordmark">nafcorp</a>
+  <!-- Kontrol menu mobile tanpa JavaScript -->
+  <input
+    type="checkbox"
+    id="nav-toggle"
+    class="nav-toggle-input"
+    aria-label="Buka atau tutup menu navigasi"
+  >
 
-        <!-- Zone 2: 4 Concise Single-Line Links -->
-        <nav class="primary-nav" aria-label="Navigasi utama">
-          <a href="#about" class="nav-link">Tentang</a>
-          <a href="#portfolio" class="nav-link">Project</a>
-          <a href="#skills" class="nav-link">Skill</a>
-          <a href="#journal" class="nav-link">Jurnal</a>
-        </nav>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand-wordmark">nafcorp</a>
 
-        <!-- Zone 3: 1 Primary CTA + Mobile Hamburger Button -->
-        <div class="header-actions">
-          <a href="#contact" class="btn btn-primary header-cta">Hubungi Saya</a>
-          <label for="nav-toggle" class="nav-toggle-btn" aria-label="Menu Navigasi">
-            <svg class="icon-open" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <line x1="4" x2="20" y1="6" y2="6" />
-              <line x1="4" x2="20" y1="12" y2="12" />
-              <line x1="4" x2="20" y1="18" y2="18" />
-            </svg>
-            <svg class="icon-close" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M18 6 6 18" />
-              <path d="m6 6 12 12" />
-            </svg>
-          </label>
+      <nav class="primary-nav" aria-label="Navigasi utama">
+        <a href="#about" class="nav-link">Tentang</a>
+        <a href="#projects" class="nav-link">Project</a>
+        <a href="#skills" class="nav-link">Skill</a>
+        <a href="#journal" class="nav-link">Sertifikasi</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#contact" class="btn btn-primary header-cta">Hubungi Saya</a>
+        <label for="nav-toggle" class="nav-toggle-btn" aria-label="Menu navigasi">
+          <svg class="icon-open" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="4" x2="20" y1="6" y2="6"></line>
+            <line x1="4" x2="20" y1="12" y2="12"></line>
+            <line x1="4" x2="20" y1="18" y2="18"></line>
+          </svg>
+          <svg class="icon-close" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 6 6 18"></path>
+            <path d="m6 6 12 12"></path>
+          </svg>
+        </label>
+      </div>
+    </div>
+
+    <nav class="mobile-drawer" aria-label="Navigasi seluler">
+      <a href="#about" class="nav-link">Tentang</a>
+      <a href="#projects" class="nav-link">Project</a>
+      <a href="#skills" class="nav-link">Skill</a>
+      <a href="#journal" class="nav-link">Sertifikasi</a>
+      <a href="#contact" class="btn btn-primary">Hubungi Saya</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+      <div class="container">
+        <div class="hero-split">
+          <div class="hero-content">
+            <p class="hero-kicker">
+              Nafis Raditya Putra Riandi &middot; Teknik Informatika Universitas Pasundan
+            </p>
+            <h1 class="hero-title">
+              Membangun jaringan &amp; web dengan <span class="serif-italic">rapi.</span>
+            </h1>
+            <p class="hero-description">
+              Dari pengelolaan infrastruktur jaringan MikroTik &amp; VLAN hingga pengembangan website berbasis HTML5 &amp; CSS3 semantik, saya berfokus membangun sistem yang stabil, terstruktur, dan mudah dirawat.
+            </p>
+            <div class="hero-cta-row">
+              <a href="#projects" class="btn btn-primary">
+                Lihat Project
+                <svg class="btn-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 7h10v10"></path>
+                  <path d="M7 17 17 7"></path>
+                </svg>
+              </a>
+              <a href="#contact" class="btn btn-outline">Ajak Kolaborasi</a>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <figure class="portrait-card">
+              <div class="portrait-frame">
+                <img
+                  src="assets/img/profile.jpg"
+                  alt="Foto profil Nafis Raditya Putra Riandi"
+                  class="portrait-img"
+                  width="340"
+                  height="340"
+                >
+              </div>
+              <figcaption class="portrait-caption">
+                <strong>Nafis Raditya Putra Riandi</strong>
+                IT Networking &amp; Web Developer &middot; Bandung
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <div class="metrics-strip" aria-label="Ringkasan fokus keahlian">
+          <div class="metric-item">
+            <span class="metric-index">01</span>
+            <span class="metric-value">MikroTik MTCNA</span>
+            <span class="metric-label">Routing, Firewall &amp; Segmentasi VLAN</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-index">02</span>
+            <span class="metric-value">HTML5 &amp; CSS3</span>
+            <span class="metric-label">Layout Responsif &amp; PHP Dasar</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-index">03</span>
+            <span class="metric-value">System &amp; LMS</span>
+            <span class="metric-label">Web Hosting, DNS &amp; Panel Kontrol</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-index">04</span>
+            <span class="metric-value">Bandung, ID</span>
+            <span class="metric-label">Terbuka untuk Kolaborasi Proyek</span>
+          </div>
         </div>
       </div>
+    </section>
 
-      <!-- Mobile CSS Drawer -->
-      <nav class="mobile-drawer" aria-label="Navigasi seluler">
-        <a href="#about" class="nav-link">Tentang</a>
-        <a href="#portfolio" class="nav-link">Project</a>
-        <a href="#skills" class="nav-link">Skill</a>
-        <a href="#journal" class="nav-link">Jurnal</a>
-        <a href="#contact" class="btn btn-primary">Hubungi Saya</a>
-      </nav>
-    </header>
+    <!-- Teks berjalan pemisah section -->
+    <div class="marquee-band" aria-hidden="true">
+      <div class="marquee-track">
+        <span class="marquee-item">nafcorp &middot; infrastruktur jaringan &middot; mikrotik mtcna &middot; segmentasi vlan &middot; pengembangan web &middot; administrasi sistem</span>
+        <span class="marquee-item">nafcorp &middot; infrastruktur jaringan &middot; mikrotik mtcna &middot; segmentasi vlan &middot; pengembangan web &middot; administrasi sistem</span>
+      </div>
+    </div>
 
-         <main>
-      <!-- Hero Split Section -->
-      <section id="home" class="hero-section">
-        <div class="container">
-          <div class="hero-split">
-            <div class="hero-content">
-              <p class="hero-kicker">
-                Nafis Raditya Putra Riandi &middot; Mahasiswa Teknik Informatika Universitas Pasundan
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+      <div class="container">
+        <input type="radio" name="project-filter" id="filter-all" class="filter-radio" checked>
+        <input type="radio" name="project-filter" id="filter-network" class="filter-radio">
+        <input type="radio" name="project-filter" id="filter-web" class="filter-radio">
+        <input type="radio" name="project-filter" id="filter-sysadmin" class="filter-radio">
+
+        <div class="section-header">
+          <div>
+            <p class="section-kicker">KARYA PILIHAN</p>
+            <h2 class="section-title">Project &amp; Portofolio</h2>
+          </div>
+
+          <div class="filter-bar" role="group" aria-label="Filter kategori project">
+            <label for="filter-all" class="filter-label">Semua</label>
+            <label for="filter-web" class="filter-label">Web Dev</label>
+            <label for="filter-network" class="filter-label">Networking</label>
+            <label for="filter-sysadmin" class="filter-label">SysAdmin</label>
+          </div>
+        </div>
+
+        <div class="grid-3 project-grid">
+          <!-- Project 1 -->
+          <article class="project-card" data-category="web sysadmin">
+            <div class="browser-chrome">
+              <div class="browser-dots" aria-hidden="true">
+                <span class="browser-dot"></span>
+                <span class="browser-dot"></span>
+                <span class="browser-dot"></span>
+              </div>
+              <span class="browser-url">unpascend2026.page.gd</span>
+            </div>
+            <div class="project-media">
+              <img
+                src="assets/img/unpascend.png"
+                alt="Tampilan website Unpascend Web Project pada layar laptop"
+                width="640"
+                height="480"
+              >
+            </div>
+            <div class="project-body">
+              <p class="project-meta">Cloud Hosting &amp; DNS &middot; Web Dev</p>
+              <h3 class="project-title">Unpascend Web Project</h3>
+              <p class="project-desc">
+                Pengembangan website informasi kegiatan mahasiswa Universitas Pasundan lengkap dengan pengaturan DNS dan deployment hosting yang stabil.
               </p>
-              <h1 class="hero-title">
-                Connecting systems with <span class="serif-italic">precision.</span>
-              </h1>
-              <p class="hero-description">
-                Dari pengelolaan infrastruktur jaringan MikroTik &amp; VLAN hingga pengembangan web berbasis HTML5 &amp; CSS3 semantik, saya membangun ekosistem digital yang stabil, rapi, dan mudah dikembangkan.
-              </p>
-              <div class="hero-cta-row">
-                <a href="#portfolio" class="btn btn-primary">
-                  Lihat Project
+              <div class="project-actions">
+                <a href="#modal-unpascend" class="text-action">
+                  Detail Proyek
                   <svg class="btn-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <path d="M7 7h10v10" />
-                    <path d="M7 17 17 7" />
+                    <path d="M7 7h10v10"></path>
+                    <path d="M7 17 17 7"></path>
                   </svg>
                 </a>
-                <a href="#contact" class="btn btn-outline">Kolaborasi Proyek</a>
-                <label for="theme-toggle" class="theme-switch-label" title="Ubah Tema Terang / Gelap">
-                  <svg class="btn-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <circle cx="12" cy="12" r="4" />
-                    <path d="M12 2v2" />
-                    <path d="M12 20v2" />
-                    <path d="m4.93 4.93 1.41 1.41" />
-                    <path d="m17.66 17.66 1.41 1.41" />
-                    <path d="M2 12h2" />
-                    <path d="M20 12h2" />
-                    <path d="m6.34 17.66-1.41 1.41" />
-                    <path d="m19.07 4.93-1.41 1.41" />
-                  </svg>
-                  Ganti Tema
-                </label>
+                <span class="mono project-year">2026</span>
               </div>
             </div>
+          </article>
 
-            
-            <!-- User Portrait Column -->
-            <div class="hero-visual">
-              <figure class="portrait-card">
-                <div class="portrait-frame">
-                  <img
-                    src="assets/images/profile.jpg"
-                    alt="Foto profil Nafis Raditya Putra Riandi"
-                    class="portrait-img"
-                    width="340"
-                    height="340"
-                  />
-                </div>
-                <figcaption class="portrait-caption">
-                  <strong>Nafis Raditya Putra Riandi</strong>
-                  IT Networking &amp; Web Developer &middot; Bandung
-                </figcaption>
-              </figure>
+          <!-- Project 2 -->
+          <article class="project-card" data-category="web">
+            <div class="browser-chrome">
+              <div class="browser-dots" aria-hidden="true">
+                <span class="browser-dot"></span>
+                <span class="browser-dot"></span>
+                <span class="browser-dot"></span>
+              </div>
+              <span class="browser-url">hajjtendi-farm.local</span>
             </div>
-          </div>
+            <div class="project-media">
+              <img
+                src="assets/img/ayampetelur.png"
+                alt="Tampilan website profil usaha Ayam Petelur Hajj Tendi"
+                width="640"
+                height="480"
+              >
+            </div>
+            <div class="project-body">
+              <p class="project-meta">Website Usaha &middot; Tahap Revisi</p>
+              <h3 class="project-title">Ayam Petelur Hajj Tendi</h3>
+              <p class="project-desc">
+                Perancangan situs profil usaha dan katalog pasokan telur peternakan dengan struktur HTML semantik, tata letak responsif, dan tampilan yang bersih.
+              </p>
+              <div class="project-actions">
+                <a href="#modal-hajjtendi" class="text-action">
+                  Detail Proyek
+                  <svg class="btn-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M7 7h10v10"></path>
+                    <path d="M7 17 17 7"></path>
+                  </svg>
+                </a>
+                <span class="mono project-year">2026</span>
+              </div>
+            </div>
+          </article>
 
-          
-          <!-- 4-Column Full-Width Focus Strip -->
-          <div class="metrics-strip" aria-label="Ringkasan fokus keahlian">
-            <div class="metric-item">
-              <span class="metric-index">01</span>
-              <span class="metric-value">MikroTik MTCNA</span>
-              <span class="metric-label">Routing, Firewall &amp; Segmentasi VLAN</span>
+          <!-- Project 3 -->
+          <article class="project-card" data-category="network sysadmin">
+            <div class="browser-chrome">
+              <div class="browser-dots" aria-hidden="true">
+                <span class="browser-dot"></span>
+                <span class="browser-dot"></span>
+                <span class="browser-dot"></span>
+              </div>
+              <span class="browser-url">routeros-vlan.lab</span>
             </div>
-            <div class="metric-item">
-              <span class="metric-index">02</span>
-              <span class="metric-value">HTML5 &amp; CSS3</span>
-              <span class="metric-label">Arsitektur Semantik &amp; PHP Native</span>
+            <div class="project-media">
+              <img
+                src="assets/img/vlann.JPEG"
+                alt="Dokumentasi perangkat MikroTik RouterOS dan topologi VLAN"
+                width="640"
+                height="480"
+              >
             </div>
-            <div class="metric-item">
-              <span class="metric-index">03</span>
-              <span class="metric-value">System &amp; LMS</span>
-              <span class="metric-label">Web Hosting, DNS &amp; Panel Kontrol</span>
+            <div class="project-body">
+              <p class="project-meta">MikroTik RouterOS &middot; SysAdmin</p>
+              <h3 class="project-title">Implementasi VLAN &amp; LMS</h3>
+              <p class="project-desc">
+                Segmentasi jaringan Virtual Local Area Network (VLAN) dan manajemen bandwidth RouterOS untuk menjaga kestabilan server Learning Management System.
+              </p>
+              <div class="project-actions">
+                <a href="#modal-vlan" class="text-action">
+                  Detail Proyek
+                  <svg class="btn-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M7 7h10v10"></path>
+                    <path d="M7 17 17 7"></path>
+                  </svg>
+                </a>
+                <span class="mono project-year">2026</span>
+              </div>
             </div>
-            <div class="metric-item">
-              <span class="metric-index">04</span>
-              <span class="metric-value">Bandung, ID</span>
-              <span class="metric-label">Terbuka untuk Proyek Kolaborasi</span>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- Subtle Marquee Section Divider -->
-      <div class="marquee-band" aria-hidden="true">
-        <div class="marquee-track">
-          <span class="marquee-item">nafcorp studio &middot; network infrastructure &middot; mikrotik mtcna &middot; vlan segmentation &middot; web development &middot; system administration</span>
-          <span class="marquee-item">nafcorp studio &middot; network infrastructure &middot; mikrotik mtcna &middot; vlan segmentation &middot; web development &middot; system administration</span>
+          </article>
         </div>
       </div>
+    </section>
 
-      
-      <!-- Selected Works / Project Terbaru (Directly Below Hero per Reference) -->
-      <section id="portfolio" class="section">
-        <div class="container">
-          <!-- Pure-CSS Radio Inputs for Category Filtering -->
-          <input type="radio" name="project-filter" id="filter-all" class="filter-radio" checked />
-          <input type="radio" name="project-filter" id="filter-network" class="filter-radio" />
-          <input type="radio" name="project-filter" id="filter-web" class="filter-radio" />
-          <input type="radio" name="project-filter" id="filter-sysadmin" class="filter-radio" />
-
-          <div class="section-header">
-            <div>
-              <p class="section-kicker">SELECTED WORKS</p>
-              <h2 class="section-title">Project &amp; Portfolio</h2>
-            </div>
-
-            <div class="filter-bar" role="group" aria-label="Filter kategori project">
-              <label for="filter-all" class="filter-label">Semua</label>
-              <label for="filter-web" class="filter-label">Web Dev</label>
-              <label for="filter-network" class="filter-label">Networking</label>
-              <label for="filter-sysadmin" class="filter-label">SysAdmin</label>
-            </div>
+    <!-- About Section -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker">FOKUS KEAHLIAN</p>
+            <h2 class="section-title">Bidang yang Ditekuni</h2>
           </div>
-
-          
-          <div class="grid-3 project-grid">
-            <!-- Project 1 -->
-            <article class="project-card" data-category="web sysadmin">
-              <div class="browser-chrome">
-                <div class="browser-dots" aria-hidden="true">
-                  <span class="browser-dot"></span>
-                  <span class="browser-dot"></span>
-                  <span class="browser-dot"></span>
-                </div>
-                <span class="browser-url">unpascend2026.page.gd</span>
-              </div>
-              <div class="project-media">
-                <img
-                  src="assets/images/unpascend.png"
-                  alt="Pratinjau Unpascend Web Project di laptop monokrom"
-                  width="640"
-                  height="480"
-                />
-              </div>
-              <div class="project-body">
-                <p class="project-meta">Cloud Hosting &amp; DNS &middot; Web Dev</p>
-                <h3 class="project-title">Unpascend Web Project</h3>
-                <p class="project-desc">
-                  Pengembangan platform web informasi kegiatan mahasiswa Universitas Pasundan lengkap dengan manajemen DNS dan deployment hosting yang stabil.
-                </p>
-                <div class="project-actions">
-                  <a href="#modal-unpascend" class="text-action">
-                    Detail Proyek
-                    <svg class="btn-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                      <path d="M7 7h10v10" />
-                      <path d="M7 17 17 7" />
-                    </svg>
-                  </a>
-                  <span class="mono" style="font-size: 0.75rem; color: var(--text-muted);">2026</span>
-                </div>
-              </div>
-            </article>
-
-            <!-- Project 2 -->
-            <article class="project-card" data-category="web">
-              <div class="browser-chrome">
-                <div class="browser-dots" aria-hidden="true">
-                  <span class="browser-dot"></span>
-                  <span class="browser-dot"></span>
-                  <span class="browser-dot"></span>
-                </div>
-              </div>
-              <div class="project-media">
-                <img
-                  src="assets/images/ayampetelur.png"
-                  alt="Pratinjau website bisnis Ayam Petelur Hajj Tendi"
-                  width="640"
-                  height="480"
-                />
-              </div>
-              <div class="project-body">
-                <p class="project-meta">Business Web (On Hold) &middot;</p>
-                <h3 class="project-title">Ayam Petelur Hajj Tendi</h3>
-                <p class="project-desc">
-                  Perancangan situs profil usaha dan katalog pasokan telur peternakan dengan struktur HTML semantik, tata letak responsif, dan identitas visual yang bersih.
-                </p>
-                <div class="project-actions">
-                  <a href="#modal-hajjtendi" class="text-action">
-                    Detail Proyek
-                    <svg class="btn-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                      <path d="M7 7h10v10" />
-                      <path d="M7 17 17 7" />
-                    </svg>
-                  </a>
-                  <span class="mono" style="font-size: 0.75rem; color: var(--text-muted);">2026</span>
-                </div>
-              </div>
-            </article>
-
-            <!-- Project 3 -->
-            <article class="project-card" data-category="network sysadmin">
-              <div class="browser-chrome">
-                <div class="browser-dots" aria-hidden="true">
-                  <span class="browser-dot"></span>
-                  <span class="browser-dot"></span>
-                  <span class="browser-dot"></span>
-                </div>
-              </div>
-              <div class="project-media">
-                <img
-                  src="assets/images/vlann.jpeg"
-                  alt="Dokumentasi perangkat MikroTik RouterOS dan topologi VLAN"
-                  width="640"
-                  height="480"
-                />
-              </div>
-              <div class="project-body">
-                <p class="project-meta">MikroTik RouterOS &middot; SysAdmin</p>
-                <h3 class="project-title">Implementasi VLAN &amp; LMS</h3>
-                <p class="project-desc">
-                  Segmentasi jaringan Virtual Local Area Network (VLAN) dan manajemen bandwidth RouterOS untuk mendukung kestabilan server Learning Management System.
-                </p>
-                <div class="project-actions">
-                  <a href="#modal-vlan" class="text-action">
-                    Detail Proyek
-                    <svg class="btn-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                      <path d="M7 7h10v10" />
-                      <path d="M7 17 17 7" />
-                    </svg>
-                  </a>
-                  <span class="mono" style="font-size: 0.75rem; color: var(--text-muted);">2026</span>
-                </div>
-              </div>
-            </article>
-          </div>
+          <p class="section-lead">
+            Menggabungkan ketelitian konfigurasi jaringan dengan struktur kode front-end yang rapi dan mudah dipahami.
+          </p>
         </div>
-      </section>
 
-      <!-- What I Do & About Practice -->
-      <section id="about" class="section">
-        <div class="container">
-          <div class="section-header">
-            <div>
-              <p class="section-kicker">DISIPLIN / FOKUS</p>
-              <h2 class="section-title">What I Do</h2>
+        <div class="grid-3 discipline-grid">
+          <article class="discipline-card">
+            <div class="discipline-top">
+              <span class="discipline-num">01</span>
+              <svg class="discipline-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="16" y="16" width="6" height="6" rx="1"></rect>
+                <rect x="2" y="16" width="6" height="6" rx="1"></rect>
+                <rect x="9" y="2" width="6" height="6" rx="1"></rect>
+                <path d="M5 16v-3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3"></path>
+                <path d="M12 12V8"></path>
+              </svg>
             </div>
+            <h3 class="discipline-title">Infrastruktur Jaringan</h3>
+            <p class="discipline-desc">
+              Merancang, mengonfigurasi, dan memelihara jaringan skala kecil hingga menengah menggunakan perangkat MikroTik dan segmentasi VLAN.
+            </p>
+          </article>
+
+          <article class="discipline-card">
+            <div class="discipline-top">
+              <span class="discipline-num">02</span>
+              <svg class="discipline-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="16 18 22 12 16 6"></polyline>
+                <polyline points="8 6 2 12 8 18"></polyline>
+              </svg>
+            </div>
+            <h3 class="discipline-title">Pengembangan Web</h3>
+            <p class="discipline-desc">
+              Membangun struktur dan antarmuka website responsif menggunakan HTML5 semantik, CSS3 (Flexbox &amp; Grid), serta PHP dasar.
+            </p>
+          </article>
+
+          <article class="discipline-card">
+            <div class="discipline-top">
+              <span class="discipline-num">03</span>
+              <svg class="discipline-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect width="20" height="8" x="2" y="2" rx="2" ry="2"></rect>
+                <rect width="20" height="8" x="2" y="14" rx="2" ry="2"></rect>
+                <line x1="6" x2="6.01" y1="6" y2="6"></line>
+                <line x1="6" x2="6.01" y1="18" y2="18"></line>
+              </svg>
+            </div>
+            <h3 class="discipline-title">Administrasi Sistem</h3>
+            <p class="discipline-desc">
+              Mengelola layanan web hosting, pengaturan DNS, panel kontrol server, serta instalasi dan pemeliharaan Learning Management System (LMS).
+            </p>
+          </article>
+        </div>
+
+        <div class="about-split">
+          <div>
+            <p class="section-kicker">TENTANG SAYA</p>
+            <h2 class="section-title about-heading">
+              Belajar dari dasar, menjaga sistem tetap sederhana.
+            </h2>
             <p class="section-lead">
-              Menggabungkan ketelitian konfigurasi jaringan dengan struktur kode front-end yang terorganisir.
+              Saya Nafis Raditya Putra Riandi, mahasiswa Teknik Informatika di Universitas Pasundan Bandung yang berkarya dengan nama <strong>nafcorp</strong>. Saya tertarik pada sistem jaringan komputer dan pengembangan web yang mengutamakan kejelasan, keteraturan, serta keandalan.
             </p>
           </div>
 
-          <div class="grid-3" style="margin-bottom: 3.5rem;">
-            <article class="discipline-card">
-              <div class="discipline-top">
-                <span class="discipline-num">01</span>
-                <svg class="discipline-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <rect x="16" y="16" width="6" height="6" rx="1" />
-                  <rect x="2" y="16" width="6" height="6" rx="1" />
-                  <rect x="9" y="2" width="6" height="6" rx="1" />
-                  <path d="M5 16v-3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3" />
-                  <path d="M12 12V8" />
-                </svg>
-              </div>
-              <h3 class="discipline-title">Network Infrastructure</h3>
-              <p class="discipline-desc">
-                Merancang, mengonfigurasi, dan memelihara jaringan skala kecil hingga menengah menggunakan perangkat MikroTik dan implementasi VLAN.
-              </p>
-            </article>
-
-            <article class="discipline-card">
-              <div class="discipline-top">
-                <span class="discipline-num">02</span>
-                <svg class="discipline-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <polyline points="16 18 22 12 16 6" />
-                  <polyline points="8 6 2 12 8 18" />
-                </svg>
-              </div>
-              <h3 class="discipline-title">Web Development</h3>
-              <p class="discipline-desc">
-                Membangun struktur dan antarmuka website yang responsif menggunakan HTML5 semantik, CSS3 modern, dan PHP dengan arsitektur modular yang rapi.
-              </p>
-            </article>
-
-            <article class="discipline-card">
-              <div class="discipline-top">
-                <span class="discipline-num">03</span>
-                <svg class="discipline-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <rect width="20" height="8" x="2" y="2" rx="2" ry="2" />
-                  <rect width="20" height="8" x="2" y="14" rx="2" ry="2" />
-                  <line x1="6" x2="6.01" y1="6" y2="6" />
-                  <line x1="6" x2="6.01" y1="18" y2="18" />
-                </svg>
-              </div>
-              <h3 class="discipline-title">System Administration</h3>
-              <p class="discipline-desc">
-                Mengelola layanan web hosting, DNS, panel kontrol, serta instalasi dan pemeliharaan Learning Management System (LMS).
-              </p>
-            </article>
-          </div>
-
-          <div class="about-split">
+          <aside class="practice-note" aria-label="Catatan prinsip kerja">
             <div>
-              <p class="section-kicker">ABOUT PRACTICE</p>
-              <h2 class="section-title" style="margin-bottom: 1.25rem;">
-                A personal practice, kept intentionally simple.
-              </h2>
-              <p class="section-lead">
-                Saya Nafis Raditya Putra Riandi, berkarya melalui <strong>nafcorp</strong>. Saya memiliki ketertarikan pada sistem jaringan dan pengembangan perangkat lunak yang mengutamakan kejelasan, keteraturan, serta keandalan dalam setiap prosesnya.
+              <p class="practice-quote">
+                Saya percaya membangun sebuah sistem membutuhkan ketelitian sejak dari fondasinya: merancang topologi atau struktur yang memang dibutuhkan, menghindari kerumitan yang tidak perlu, dan memastikan semuanya berjalan konsisten.
+              </p>
+              <p class="practice-quote">
+                Fokus saya saat ini berada di persimpangan antara jaringan komputer, pembuatan website statis maupun dinamis, dan pengelolaan server. Halaman ini menjadi rangkuman perjalanan belajar serta karya yang telah saya kerjakan.
               </p>
             </div>
+            <p class="practice-signature">NAFCORP &mdash; 2026</p>
+          </aside>
+        </div>
+      </div>
+    </section>
 
-            <aside class="practice-note" aria-label="Catatan filosofi kerja">
-              <div>
-                <p class="practice-quote">
-                  Saya percaya bahwa membangun sebuah sistem membutuhkan pendekatan yang matang, layaknya seorang perajin yang memahami setiap material sebelum mengolahnya. Memulai dari fondasi, mengatur hal-hal yang memang diperlukan, dan menyusun hasil akhir yang sederhana namun mampu bekerja secara konsisten.
-                <p class="practice-quote">
-                  Ruang lingkup pekerjaan saya berada di antara infrastruktur jaringan, pengembangan web, dan manajemen sistem. Website ini menjadi ruang untuk mempertemukan berbagai bidang tersebut dalam satu kesatuan tanpa kehilangan esensi kesederhanaannya.
-                </p>
-
-              </div>
-
-              <p class="practice-signature">NAFCORP &mdash; 2026</p>
-
-            </aside>
+    <!-- Sertifikasi & Tabel Teknis -->
+    <section id="journal" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker">PENCAPAIAN &amp; RINGKASAN</p>
+            <h2 class="section-title">Sertifikasi</h2>
           </div>
         </div>
-      </section>
 
-      <!-- Credentials, Semantic Table & Materials Shelf -->
-      <section id="journal" class="section">
-        <div class="container">
-          <div class="section-header">
-            <div>
-              <p class="section-kicker">CREDENTIALS &amp; JOURNAL</p>
-              <h2 class="section-title">Certifications</h2>
-            </div>
-          </div>
+        <div class="grid-2">
+          <article class="cert-card">
+            <p class="cert-year">2026</p>
+            <h3 class="cert-title">Sertifikasi MikroTik MTCNA</h3>
+            <p class="cert-desc">
+              Pelatihan dan sertifikasi resmi dasar pengelolaan jaringan, routing, firewall, dan manajemen bandwidth menggunakan RouterOS MikroTik.
+            </p>
+          </article>
 
-          <div class="grid-2">
-            <article class="cert-card">
-              <p class="cert-year">2026</p>
-              <h3 class="cert-title">Sertifikasi MikroTik MTCNA</h3>
-              <p class="cert-desc">
-                Pelatihan dan sertifikasi resmi dasar pengelolaan jaringan, routing, dan manajemen bandwidth menggunakan RouterOS MikroTik.
-              </p>
-            </article>
+          <article class="cert-card">
+            <p class="cert-year">2026</p>
+            <h3 class="cert-title">Implementasi VLAN &amp; Manajemen LMS</h3>
+            <p class="cert-desc">
+              Konfigurasi Virtual Local Area Network (VLAN) untuk segmentasi keamanan jaringan yang dipadukan dengan pengelolaan Learning Management System (LMS).
+            </p>
+          </article>
+        </div>
 
-            <article class="cert-card">
-              <p class="cert-year">2026</p>
-              <h3 class="cert-title">Implementasi VLAN &amp; Manajemen LMS</h3>
-              <p class="cert-desc">
-                Konfigurasi Virtual Local Area Network (VLAN) untuk segmentasi keamanan jaringan yang digabungkan dengan pengelolaan Learning Management System (LMS).
-              </p>
-            </article>
-          </div>
-
-          <!-- Semantic HTML Table (Assignment Requirement) -->
-          <div class="table-block">
-            <div class="table-wrap">
-              <table class="data-table">
-                <caption>Matriks Spesifikasi Teknis, Sertifikasi &amp; Layanan nafcorp</caption>
-                <thead>
-                  <tr>
-                    <th scope="col">No.</th>
-                    <th scope="col">Bidang / Layanan</th>
-                    <th scope="col">Teknologi Utama</th>
-                    <th scope="col">Tahun</th>
-                    <th scope="col">Status</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  <tr>
-                    <th scope="row" class="table-num">01</th>
-                    <td>Sertifikasi MikroTik MTCNA</td>
-                    <td>RouterOS, Static Routing, Queue, Firewall</td>
-                    <td class="table-num">2026</td>
-                    <td>Tersertifikasi</td>
-                  </tr>
-                  <tr>
-                    <th scope="row" class="table-num">02</th>
-                    <td>Segmentasi Jaringan VLAN</td>
-                    <td>IEEE 802.1Q Trunking, Switch &amp; Bridge</td>
-                    <td class="table-num">2026</td>
-                    <td>Tersertifikasi</td>
-                  </tr>
-                  <tr>
-                    <th scope="row" class="table-num">03</th>
-                    <td>Administrasi Sistem &amp; LMS</td>
-                    <td>cPanel, DNS Record, Moodle / LMS Setup</td>
-                    <td class="table-num">2026</td>
-                    <td>Tersertifikasi</td>
-                  </tr>
-                </tbody>
-                <tfoot>
-                  <tr>
-                    <td colspan="5">Total 4 fokus kompetensi aktif &middot; Diperbarui 2026 oleh Nafis Raditya Putra Riandi</td>
-                  </tr>
-                </tfoot>
-              </table>
-            </div>
+        <div class="table-block">
+          <div class="table-wrap">
+            <table class="data-table">
+              <caption>Daftar Fokus Kompetensi Teknis &amp; Sertifikasi</caption>
+              <thead>
+                <tr>
+                  <th scope="col">No.</th>
+                  <th scope="col">Bidang / Kompetensi</th>
+                  <th scope="col">Teknologi Utama</th>
+                  <th scope="col">Tahun</th>
+                  <th scope="col">Status</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row" class="table-num">01</th>
+                  <td>Sertifikasi MikroTik MTCNA</td>
+                  <td>RouterOS, Static Routing, Queue, Firewall</td>
+                  <td class="table-num">2026</td>
+                  <td>Tersertifikasi</td>
+                </tr>
+                <tr>
+                  <th scope="row" class="table-num">02</th>
+                  <td>Segmentasi Jaringan VLAN</td>
+                  <td>IEEE 802.1Q Trunking, Switch &amp; Bridge</td>
+                  <td class="table-num">2026</td>
+                  <td>Tersertifikasi</td>
+                </tr>
+                <tr>
+                  <th scope="row" class="table-num">03</th>
+                  <td>Administrasi Sistem &amp; LMS</td>
+                  <td>cPanel, DNS Record, Setup LMS</td>
+                  <td class="table-num">2026</td>
+                  <td>Aktif</td>
+                </tr>
+                <tr>
+                  <th scope="row" class="table-num">04</th>
+                  <td>Pengembangan Web Statis</td>
+                  <td>HTML5 Semantik, CSS3 Flexbox &amp; Grid, Git</td>
+                  <td class="table-num">2026</td>
+                  <td>Aktif</td>
+                </tr>
+              </tbody>
+              <tfoot>
+                <tr>
+                  <td colspan="5">Total 4 fokus kompetensi aktif &middot; Diperbarui 2026 oleh Nafis Raditya Putra Riandi</td>
+                </tr>
+              </tfoot>
+            </table>
           </div>
         </div>
-      </section>
+      </div>
+    </section>
 
-      <!-- Materials / Skills Shelf -->
-      <section id="skills" class="section">
-        <div class="container">
-          <div class="skills-shelf-split">
-            <div>
-              <p class="section-kicker">MATERIALS</p>
-              <h2 class="section-title" style="margin-bottom: 1rem;">
-                Tools and skills, arranged like a small shelf.
-              </h2>
-              <p class="section-lead">
-                Teknologi adalah alat. Tujuan utamanya adalah menciptakan sistem yang jelas, stabil, dan fungsional.
-              </p>
-            </div>
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="skills-shelf-split">
+          <div>
+            <p class="section-kicker">KEAHLIAN</p>
+            <h2 class="section-title skills-heading">
+              Alat &amp; teknologi yang saya pelajari.
+            </h2>
+            <p class="section-lead">
+              Teknologi hanyalah alat bantu. Tujuannya tetap sama: menghadirkan sistem yang jelas, stabil, dan nyaman digunakan.
+            </p>
+          </div>
 
-            <div class="shelf-grid">
-              <article class="shelf-card">
-                <h3 class="shelf-title">Networking</h3>
-                <ul class="shelf-list">
-                  <li class="shelf-item">MikroTik RouterOS</li>
-                  <li class="shelf-item">VLAN</li>
-                  <li class="shelf-item">Routing</li>
-                  <li class="shelf-item">LAN/WAN</li>
-                  <li class="shelf-item">Troubleshooting</li>
-                </ul>
-              </article>
+          <div class="shelf-grid">
+            <article class="shelf-card">
+              <h3 class="shelf-title">Jaringan (Networking)</h3>
+              <ul class="shelf-list">
+                <li class="shelf-item">MikroTik RouterOS</li>
+                <li class="shelf-item">VLAN</li>
+                <li class="shelf-item">Routing</li>
+                <li class="shelf-item">LAN/WAN</li>
+                <li class="shelf-item">Troubleshooting</li>
+              </ul>
+            </article>
 
-              <article class="shelf-card">
-                <h3 class="shelf-title">Programming</h3>
-                <ul class="shelf-list">
-                  <li class="shelf-item">HTML5 Semantik</li>
-                  <li class="shelf-item">CSS3 Grid &amp; Flex</li>
-                  <li class="shelf-item">PHP Native</li>
-                  <li class="shelf-item">Modular Code</li>
-                </ul>
-              </article>
+            <article class="shelf-card">
+              <h3 class="shelf-title">Pemrograman Web</h3>
+              <ul class="shelf-list">
+                <li class="shelf-item">HTML5 Semantik</li>
+                <li class="shelf-item">CSS3 Grid &amp; Flexbox</li>
+                <li class="shelf-item">PHP Dasar</li>
+                <li class="shelf-item">Git &amp; GitHub</li>
+              </ul>
+            </article>
 
-              <article class="shelf-card">
-                <h3 class="shelf-title">Infrastructure</h3>
-                <ul class="shelf-list">
-                  <li class="shelf-item">Web Hosting</li>
-                  <li class="shelf-item">cPanel</li>
-                  <li class="shelf-item">DNS Management</li>
-                  <li class="shelf-item">LMS Setup</li>
-                </ul>
-              </article>
+            <article class="shelf-card">
+              <h3 class="shelf-title">Infrastruktur</h3>
+              <ul class="shelf-list">
+                <li class="shelf-item">Web Hosting</li>
+                <li class="shelf-item">cPanel</li>
+                <li class="shelf-item">Manajemen DNS</li>
+                <li class="shelf-item">Setup LMS</li>
+              </ul>
+            </article>
 
-              <article class="shelf-card">
-                <h3 class="shelf-title">Soft Skills</h3>
-                <ul class="shelf-list">
-                  <li class="shelf-item">Problem Solving</li>
-                  <li class="shelf-item">Adaptability</li>
-                  <li class="shelf-item">Teamwork</li>
-                  <li class="shelf-item">Communication</li>
-                </ul>
-              </article>
-            </div>
+            <article class="shelf-card">
+              <h3 class="shelf-title">Soft Skills</h3>
+              <ul class="shelf-list">
+                <li class="shelf-item">Pemecahan Masalah</li>
+                <li class="shelf-item">Adaptasi Cepat</li>
+                <li class="shelf-item">Kerja Tim</li>
+                <li class="shelf-item">Komunikasi</li>
+              </ul>
+            </article>
           </div>
         </div>
-      </section>
-    </main>
+      </div>
+    </section>
 
-    <!-- Monochrome Dark Contact Form & Footer -->
-    <footer id="contact" class="site-footer">
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
       <div class="container">
         <div class="contact-split">
           <div>
-            <p class="section-kicker" style="color: var(--footer-muted);">DIRECT CONTACT / INQUIRY</p>
+            <p class="section-kicker footer-kicker">KONTAK LANGSUNG</p>
             <h2 class="contact-heading">
-              Let&rsquo;s build <span class="serif-italic">with care.</span>
+              Mari terhubung &amp; <span class="serif-italic">berdiskusi.</span>
             </h2>
             <p class="contact-copy">
-              Punya ide proyek, butuh setup infrastruktur jaringan, atau sekadar ingin diskusi? Kirim pesan lewat formulir di samping atau hubungi email langsung.
+              Punya ide proyek, butuh bantuan setup jaringan, atau ingin berdiskusi seputar pengembangan web? Silakan kirim pesan melalui formulir di samping atau email langsung.
             </p>
             <a href="mailto:nafradityaa@gmail.com" class="contact-direct-btn">
               <svg class="btn-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <rect width="20" height="16" x="2" y="4" rx="2" />
-                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
               </svg>
               nafradityaa@gmail.com
             </a>
 
             <div class="footer-meta-block">
-              <p class="footer-meta-label">Location &amp; Scope</p>
-              <p class="footer-meta-value">Bandung, Indonesia</p>
+              <p class="footer-meta-label">Lokasi</p>
+              <p class="footer-meta-value">Bandung, Jawa Barat</p>
             </div>
 
             <nav class="social-links" aria-label="Tautan media sosial">
@@ -575,12 +547,9 @@
               <a href="mailto:nafradityaa@gmail.com" class="social-link">EMAIL</a>
               <a href="https://linkedin.com/" target="_blank" rel="noopener noreferrer" class="social-link">LINKEDIN</a>
               <a href="https://instagram.com/" target="_blank" rel="noopener noreferrer" class="social-link">INSTAGRAM</a>
-              <a href="https://tiktok.com/" target="_blank" rel="noopener noreferrer" class="social-link">TIKTOK</a>
-              <a href="https://facebook.com/" target="_blank" rel="noopener noreferrer" class="social-link">FACEBOOK</a>
             </nav>
           </div>
 
-          <!-- Semantic HTML5 Contact Form (Assignment Requirement) -->
           <form
             class="contact-form"
             action="mailto:nafradityaa@gmail.com"
@@ -588,7 +557,7 @@
             enctype="text/plain"
           >
             <fieldset class="form-fieldset">
-              <legend class="form-legend">Formulir Kolaborasi &amp; Pertanyaan</legend>
+              <legend class="form-legend">Formulir Pesan &amp; Kolaborasi</legend>
 
               <div class="form-row">
                 <div class="form-group">
@@ -598,10 +567,11 @@
                     id="contact-name"
                     name="nama"
                     class="form-control"
-                    placeholder="Contoh: Raka Pratama"
+                    placeholder="Contoh: Budi Santoso"
+                    autocomplete="name"
                     required
                     minlength="2"
-                  />
+                  >
                 </div>
 
                 <div class="form-group">
@@ -612,28 +582,30 @@
                     name="email"
                     class="form-control"
                     placeholder="nama@domain.com"
+                    autocomplete="email"
                     required
-                  />
+                  >
                 </div>
               </div>
+
               <div class="form-group">
-                <label for="contact-topic" class="form-label">Topik Kebutuhan</label>
+                <label for="contact-topic" class="form-label">Topik Pesan</label>
                 <select id="contact-topic" name="topik" class="form-control" required>
-                  <option value="" disabled selected>Pilih kategori layanan...</option>
-                  <option value="Network Infrastructure & VLAN">Network Infrastructure &amp; VLAN</option>
-                  <option value="Web Development (HTML/CSS/PHP)">Web Development (HTML/CSS/PHP)</option>
-                  <option value="System Administration & LMS">System Administration &amp; LMS</option>
-                  <option value="Kolaborasi Tugas / Proyek Lainnya">Kolaborasi Tugas / Proyek Lainnya</option>
+                  <option value="" disabled selected>Pilih kategori kebutuhan...</option>
+                  <option value="Infrastruktur Jaringan & VLAN">Infrastruktur Jaringan &amp; VLAN</option>
+                  <option value="Pengembangan Web (HTML/CSS/PHP)">Pengembangan Web (HTML/CSS/PHP)</option>
+                  <option value="Administrasi Sistem & LMS">Administrasi Sistem &amp; LMS</option>
+                  <option value="Diskusi / Proyek Lainnya">Diskusi / Proyek Lainnya</option>
                 </select>
               </div>
 
               <div class="form-group">
-                <label for="contact-message" class="form-label">Pesan / Ringkasan Proyek</label>
+                <label for="contact-message" class="form-label">Pesan</label>
                 <textarea
                   id="contact-message"
                   name="pesan"
                   class="form-control"
-                  placeholder="Ceritakan kebutuhan atau jadwal diskusi Anda..."
+                  placeholder="Tuliskan pesan atau kebutuhan proyek Anda..."
                   required
                   minlength="10"
                 ></textarea>
@@ -646,101 +618,101 @@
             </fieldset>
           </form>
         </div>
-
-        <div class="footer-bottom">
-          <p>Nafis R. &copy; 2026</p>
-          <p>nafcorp &mdash; Crafted with HTML5 &amp; CSS3.</p>
-        </div>
       </div>
-    </footer>
+    </section>
+  </main>
 
-    <!-- Pure-CSS :target Project Detail Lightbox Modals -->
-    <div id="modal-unpascend" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-unpascend-title">
-      <div class="modal-dialog">
-        <a href="#portfolio" class="modal-close" aria-label="Tutup modal">&times;</a>
-        <img src="assets/images/dashcend.png" alt="Unpascend Web Project" class="modal-image" />
-        <div class="modal-content">
-          <p class="section-kicker">CLOUD HOSTING &amp; DNS &middot; 2026</p>
-          <h3 id="modal-unpascend-title" class="modal-title">Unpascend Web Project</h3>
-          <p class="section-lead">
-            Platform web untuk publikasi informasi dan koordinasi kegiatan mahasiswa Universitas Pasundan. Dibangun dengan struktur file terpisah yang rapi serta konfigurasi DNS &amp; hosting mandiri di domain unpascend2026.page.gd.
-          </p>
-          <div class="modal-specs">
-            <div>
-              <span class="modal-spec-label">Peran</span>
-              <span class="modal-spec-value">Web &amp; DNS Admin</span>
-            </div>
-            <div>
-              <span class="modal-spec-label">Teknologi</span>
-              <span class="modal-spec-value">HTML5, CSS3, PHP, DNS</span>
-            </div>
-            <div>
-              <span class="modal-spec-label">Status</span>
-              <span class="modal-spec-value">Produksi</span>
-            </div>
+  <footer class="site-footer">
+    <div class="container footer-bottom">
+      <p>Nafis Raditya Putra Riandi &copy; 2026</p>
+      <p>nafcorp &mdash; Dibuat dengan HTML5 &amp; CSS3.</p>
+    </div>
+  </footer>
+
+  <!-- Lightbox Detail Proyek dengan CSS :target -->
+  <div id="modal-unpascend" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-unpascend-title">
+    <div class="modal-dialog">
+      <a href="#projects" class="modal-close" aria-label="Tutup jendela detail">&times;</a>
+      <img src="assets/img/dashcend.png" alt="Tampilan dashboard Unpascend Web Project" class="modal-image">
+      <div class="modal-content">
+        <p class="section-kicker">CLOUD HOSTING &amp; DNS &middot; 2026</p>
+        <h3 id="modal-unpascend-title" class="modal-title">Unpascend Web Project</h3>
+        <p class="section-lead">
+          Platform web untuk publikasi informasi dan koordinasi kegiatan mahasiswa Universitas Pasundan. Dibangun dengan struktur file yang rapi serta konfigurasi DNS dan hosting mandiri pada domain unpascend2026.page.gd.
+        </p>
+        <div class="modal-specs">
+          <div>
+            <span class="modal-spec-label">Peran</span>
+            <span class="modal-spec-value">Web &amp; DNS Admin</span>
+          </div>
+          <div>
+            <span class="modal-spec-label">Teknologi</span>
+            <span class="modal-spec-value">HTML5, CSS3, PHP, DNS</span>
+          </div>
+          <div>
+            <span class="modal-spec-label">Status</span>
+            <span class="modal-spec-value">Selesai (Online)</span>
           </div>
         </div>
       </div>
     </div>
+  </div>
 
-    <div id="modal-hajjtendi" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-hajjtendi-title">
-      <div class="modal-dialog">
-        <a href="#portfolio" class="modal-close" aria-label="Tutup modal">&times;</a>
-        <img src="assets/images/dalamkandang.png" alt="Ayam Petelur Hajj Tendi" class="modal-image" />
-        <div class="modal-content">
-          <p class="section-kicker">BUSINESS WEB (ON HOLD) &middot; 2026</p>
-          <h3 id="modal-hajjtendi-title" class="modal-title">Ayam Petelur Hajj Tendi</h3>
-          <p class="section-lead">
-            Website profil usaha dan katalog produk peternakan ayam petelur untuk memperluas jangkauan mitra bisnis lokal. Difokuskan pada keterbacaan informasi harga, kapasitas suplai, dan alur kontak langsung.
-          </p>
-          <div class="modal-specs">
-            <div>
-              <span class="modal-spec-label">Peran</span>
-              <span class="modal-spec-value">FULL STACK DEVELOPER</span>
-            </div>
-            <div>
-              <span class="modal-spec-label">Teknologi</span>
-              <span class="modal-spec-value">HTML5 Semantik &amp; CSS3</span>
-            </div>
-            <div>
-              <span class="modal-spec-label">Status</span>
-              <span class="modal-spec-value">On Hold (Tahap Revisi)</span>
-            </div>
+  <div id="modal-hajjtendi" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-hajjtendi-title">
+    <div class="modal-dialog">
+      <a href="#projects" class="modal-close" aria-label="Tutup jendela detail">&times;</a>
+      <img src="assets/img/dalamkandang.png" alt="Foto dokumentasi peternakan Ayam Petelur Hajj Tendi" class="modal-image">
+      <div class="modal-content">
+        <p class="section-kicker">WEBSITE USAHA &middot; 2026</p>
+        <h3 id="modal-hajjtendi-title" class="modal-title">Ayam Petelur Hajj Tendi</h3>
+        <p class="section-lead">
+          Website profil usaha dan katalog produk peternakan ayam petelur untuk memperluas jangkauan mitra bisnis lokal. Fokus pada keterbacaan informasi harga, kapasitas suplai, dan alur kontak langsung.
+        </p>
+        <div class="modal-specs">
+          <div>
+            <span class="modal-spec-label">Peran</span>
+            <span class="modal-spec-value">Web Developer</span>
+          </div>
+          <div>
+            <span class="modal-spec-label">Teknologi</span>
+            <span class="modal-spec-value">HTML5 Semantik &amp; CSS3</span>
+          </div>
+          <div>
+            <span class="modal-spec-label">Status</span>
+            <span class="modal-spec-value">Tahap Revisi</span>
           </div>
         </div>
       </div>
     </div>
+  </div>
 
-    <div id="modal-vlan" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-vlan-title">
-      <div class="modal-dialog">
-        <a href="#portfolio" class="modal-close" aria-label="Tutup modal">&times;</a>
-        <img src="assets/images/vlan2.png" alt="Implementasi VLAN &amp; LMS" class="modal-image" />
-        <div class="modal-content">
-          <p class="section-kicker">NETWORK INFRASTRUCTURE &amp; SYSADMIN &middot; 2026</p>
-          <h3 id="modal-vlan-title" class="modal-title">Implementasi VLAN &amp; Manajemen LMS</h3>
-          <p class="section-lead">
-            Perancangan topologi segmentasi jaringan menggunakan VLAN pada perangkat MikroTik RouterOS untuk memisahkan lalu lintas pengguna dan server Learning Management System (LMS) agar akses pembelajaran tetap stabil.
-          </p>
-          <div class="modal-specs">
-            <div>
-              <span class="modal-spec-label">Peran</span>
-              <span class="modal-spec-value">Network &amp; SysAdmin</span>
-            </div>
-            <div>
-              <span class="modal-spec-label">Teknologi</span>
-              <span class="modal-spec-value">MikroTik, VLAN 802.1Q, LMS</span>
-            </div>
-            <div>
-              <span class="modal-spec-label">Status</span>
-              <span class="modal-spec-value">Selesai &amp; Terdokumentasi</span>
-            </div>
+  <div id="modal-vlan" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-vlan-title">
+    <div class="modal-dialog">
+      <a href="#projects" class="modal-close" aria-label="Tutup jendela detail">&times;</a>
+      <img src="assets/img/vlan2.png" alt="Diagram konfigurasi VLAN dan manajemen LMS" class="modal-image">
+      <div class="modal-content">
+        <p class="section-kicker">JARINGAN &amp; SYSADMIN &middot; 2026</p>
+        <h3 id="modal-vlan-title" class="modal-title">Implementasi VLAN &amp; Manajemen LMS</h3>
+        <p class="section-lead">
+          Perancangan topologi segmentasi jaringan menggunakan VLAN pada perangkat MikroTik RouterOS untuk memisahkan lalu lintas pengguna dan server Learning Management System (LMS) agar akses pembelajaran tetap stabil.
+        </p>
+        <div class="modal-specs">
+          <div>
+            <span class="modal-spec-label">Peran</span>
+            <span class="modal-spec-value">Network &amp; SysAdmin</span>
+          </div>
+          <div>
+            <span class="modal-spec-label">Teknologi</span>
+            <span class="modal-spec-value">MikroTik, VLAN 802.1Q, LMS</span>
+          </div>
+          <div>
+            <span class="modal-spec-label">Status</span>
+            <span class="modal-spec-value">Terdokumentasi</span>
           </div>
         </div>
       </div>
     </div>
-  <script type="module" src="/index.tsx"></script>
-
-
+  </div>
 </body>
 
 </html>
