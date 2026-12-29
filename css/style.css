@@ -1419,3 +1419,7 @@ textarea.form-control {
     justify-content: center;
   }
 }
+
+.cert-card .text-action {
+  margin-top: 1rem;
+}

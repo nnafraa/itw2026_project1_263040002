@@ -25,6 +25,7 @@ Website portofolio statis pribadi (single page) yang menampilkan profil singkat,
 | 2026-12-18 | Gemini | Membuat menu hamburger & detail project tanpa JS | Penjelasan cara kerja checkbox `:checked` dengan transisi `max-height` dan `:target` untuk modal |
 | 2026-12-20 | Gemini | Menerapkan dark mode & reduced motion dengan CSS | Struktur `@media (prefers-color-scheme: dark)` memakai variabel `:root` |
 | 2026-12-22 | Gemini | Review akhir kebersihan kode & kesesuaian tugas | Saran menyatukan file CSS ke `css/style.css`, hapus `style` inline, dan tambah `autocomplete` pada form |
+| 2026-12-29 | Claude | Penjelasan kode dan tambah link | Snippet tag <a> dan CSS margin |
 
 ## Bonus yang diklaim
 - Dark mode: `css/style.css`, baris 46–73 (`@media (prefers-color-scheme: dark)` dengan CSS Variables)
